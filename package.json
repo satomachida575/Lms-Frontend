@@ -1,0 +1,21 @@
+{
+  "name": "lms-frontend",
+  "private": true,
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "scripts": {
+    "dev:landing": "npm run dev --workspace=apps/landing",
+    "dev:blog": "npm run dev --workspace=apps/blog",
+    "dev:student": "npm run dev --workspace=apps/student",
+    "dev:instructor": "npm run dev --workspace=apps/instructor",
+    "dev:admin": "npm run dev --workspace=apps/admin",
+    "build:all": "npm run build --workspaces",
+    "lint": "npm run lint --workspaces --if-present",
+    "type-check": "npm run type-check --workspaces --if-present"
+  },
+  "devDependencies": {
+    "typescript": "^5.4.5"
+  }
+}
